@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Server monitor",
+    "description": "Shows live server metrics (CPU, memory, disk, load, uptime, network) in the composer dock below the chat input. Read-only; refreshes every 5 seconds."
+  }
+}

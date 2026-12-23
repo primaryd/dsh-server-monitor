@@ -1,0 +1,3 @@
+- insert:
+    - id: server-monitor
+      name: 'dsh-server-monitor'
